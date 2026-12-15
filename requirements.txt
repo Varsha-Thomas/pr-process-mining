@@ -1,0 +1,5 @@
+pandas
+requests
+pm4py
+scikit-learn
+numpy

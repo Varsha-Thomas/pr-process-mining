@@ -1,0 +1,28 @@
+{
+  "name": "Corporate Navy",
+  "dataColors": ["#0B3C5D", "#1D7FA8", "#5BB5D5", "#F2A541", "#C8553D", "#8FA3B3", "#2E8B7A", "#A9C7DA"],
+  "background": "#F4F6F8",
+  "foreground": "#1F2D3A",
+  "tableAccent": "#0B3C5D",
+  "good": "#2E8B7A",
+  "neutral": "#F2A541",
+  "bad": "#C8553D",
+  "maximum": "#0B3C5D",
+  "center": "#F2F5F7",
+  "minimum": "#A9C7DA",
+  "textClasses": {
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#0B3C5D"},
+    "label": {"fontFace": "Segoe UI", "fontSize": 10, "color": "#5B6B79"},
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#0B3C5D"},
+    "header": {"fontFace": "Segoe UI Semibold", "fontSize": 11, "color": "#0B3C5D"}
+  },
+  "visualStyles": {
+    "*": {"*": {
+      "title": [{"show": true, "fontColor": {"solid": {"color": "#0B3C5D"}}, "fontSize": 13}],
+      "background": [{"show": true, "color": {"solid": {"color": "#FFFFFF"}}, "transparency": 0}],
+      "border": [{"show": true, "color": {"solid": {"color": "#DDE3E8"}}, "radius": 6}],
+      "dropShadow": [{"show": true, "preset": "BottomRight"}]
+    }},
+    "page": {"*": {"background": [{"color": {"solid": {"color": "#F4F6F8"}}, "transparency": 0}]}}
+  }
+}
